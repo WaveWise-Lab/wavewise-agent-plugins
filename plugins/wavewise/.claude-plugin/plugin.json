@@ -7,7 +7,9 @@
     "url": "https://wavewiseintelligence.com"
   },
   "homepage": "https://wavewiseintelligence.com/ai-apps",
+  "privacyPolicyUrl": "https://wavewiseintelligence.com/privacy",
   "repository": "https://github.com/WaveWise-Lab/wavewise-agent-plugins",
+  "license": "Apache-2.0",
   "keywords": [
     "geo",
     "ai-visibility",
