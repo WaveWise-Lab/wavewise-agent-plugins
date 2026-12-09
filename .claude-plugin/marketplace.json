@@ -9,7 +9,7 @@
     {
       "name": "wavewise",
       "source": "./plugins/wavewise",
-      "description": "WaveWise Merchant: AI-visibility measurements, missions, evidence and confirmed brand facts, with your consent."
+      "description": "WaveWise Merchant: AI-visibility measurements, missions, evidence, confirmed brand facts and creator campaigns, plus decisions, fact proposals and re-measurements with your consent."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "name": "wavewise",
   "version": "0.2.0",
-  "description": "WaveWise Merchant in Codex and ChatGPT: read AI-visibility measurements, missions, evidence and confirmed brand facts, and record decisions with your consent.",
+  "description": "WaveWise Merchant in Codex and ChatGPT: read AI-visibility measurements, missions, evidence, confirmed brand facts and creator campaign plans. With your consent it can also record decisions, propose facts and corrections, start a re-measurement you have previewed, and draft creator sourcing briefs and plan changes.",
   "author": {
     "name": "WaveWise",
     "url": "https://wavewiseintelligence.com"
