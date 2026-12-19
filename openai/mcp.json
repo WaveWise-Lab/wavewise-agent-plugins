@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "wavewise": {
+      "url": "https://mcp.wavewiseintelligence.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.wavewiseintelligence.com/oauth/authorize",
+            "tokenUrl": "https://mcp.wavewiseintelligence.com/oauth/token",
+            "client": { "mode": "cimd" },
+            "resource": "https://mcp.wavewiseintelligence.com/mcp",
+            "defaultScopes": [
+              "geo.read",
+              "geo.write",
+              "geo.measure",
+              "truth.read",
+              "truth.propose",
+              "growth.read",
+              "growth.propose"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
