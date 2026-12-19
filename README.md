@@ -31,6 +31,7 @@ AI 应用能做的事不会超出你在工作区里的角色。会产生费用�
 .claude-plugin/marketplace.json       Claude Code 插件市场
 .agents/plugins/marketplace.json      Codex 仓库级插件市场
 plugins/wavewise/
+  README.md                           插件目录列表页的正文（面向用户）
   .claude-plugin/plugin.json          Claude 清单
   .codex-plugin/plugin.json           Codex / ChatGPT 清单
   .mcp.json                           远程 MCP 服务（两边共用）
