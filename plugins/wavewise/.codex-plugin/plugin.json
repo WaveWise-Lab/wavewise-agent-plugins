@@ -6,7 +6,7 @@
     "name": "WaveWise",
     "url": "https://wavewiseintelligence.com"
   },
-  "homepage": "https://wavewiseintelligence.com/ai-apps",
+  "homepage": "https://wavewiseintelligence.com",
   "repository": "https://github.com/WaveWise-Lab/wavewise-agent-plugins",
   "keywords": [
     "geo",
@@ -28,8 +28,9 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://wavewiseintelligence.com/ai-apps",
+    "websiteURL": "https://wavewiseintelligence.com",
     "privacyPolicyURL": "https://wavewiseintelligence.com/privacy",
+    "termsOfServiceURL": "https://wavewiseintelligence.com/terms",
     "defaultPrompt": [
       "Where did our latest measurement lose to competitors?",
       "Which missions are waiting for a decision?",
