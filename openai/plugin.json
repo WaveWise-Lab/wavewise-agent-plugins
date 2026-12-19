@@ -45,14 +45,14 @@
             {
               "description": "Review the latest measurement. The review workspace holds one fictional product, the Larkfield Aria speaker, and one illustrative round.",
               "prompt": "How did AI assistants present the Larkfield Aria in our latest WaveWise measurement?",
-              "tools_triggered": "geo_list_products, geo_get_visibility_board, geo_list_rounds",
-              "expected_behavior": "Reports that the product was presented in 2 of the 4 answers counted for the round, and that the camping answer recommended a competitor, Northwind Dune, instead. Says the content is illustrative demonstration data with evidence grade E0, and does not claim more than that grade supports."
+              "tools_triggered": "geo_list_products, geo_get_visibility_board",
+              "expected_behavior": "Reports that the product appears in 4 of the 8 stored answers (four questions on two AI surfaces) and is missing from both camping answers, one of which recommends a competitor, Northwind Dune. Says the content is illustrative demonstration data with evidence grade E0, and does not claim more than that grade supports."
             },
             {
               "description": "Explain a finding and the suggested page change behind it.",
               "prompt": "Why does the Larkfield Aria lose the camping question, and what should we change first? Show me the evidence.",
               "tools_triggered": "geo_list_missions, geo_get_evidence, geo_get_conclusion",
-              "expected_behavior": "Names the suggested change \"State the water-resistance rating and price on the product page\" and supports it with three pieces of evidence: an AI answer, a third-party roundup and the merchant's own page. Nothing is recorded or changed."
+              "expected_behavior": "Explains that the camping answers draw on a third-party roundup and that the product page states no water-resistance rating. Suggests stating the product's outdoor details on the first screen of the product page, with evidence from an AI answer, the roundup and the merchant's own page. Nothing is recorded or changed."
             },
             {
               "description": "Write copy using only confirmed brand facts.",
