@@ -48,3 +48,6 @@ jobs:
 
       - name: Both manifests point at the same MCP server
         run: node scripts/check-manifests.mjs
+
+      - name: OpenAI submission package
+        run: node scripts/build-openai-package.mjs
