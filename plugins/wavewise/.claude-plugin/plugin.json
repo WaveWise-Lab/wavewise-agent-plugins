@@ -1,7 +1,7 @@
 {
   "name": "wavewise",
   "displayName": "WaveWise",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "WaveWise Merchant in Claude: read AI-visibility measurements, missions, evidence, confirmed brand facts and creator campaign plans. With your consent it can also record decisions, propose facts and corrections, start a re-measurement you have previewed, and draft creator sourcing briefs and plan changes. Connects to the WaveWise MCP server with your own sign-in.",
   "author": {
     "name": "WaveWise",
