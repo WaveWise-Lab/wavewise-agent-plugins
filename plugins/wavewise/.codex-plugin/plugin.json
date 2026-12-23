@@ -1,6 +1,6 @@
 {
   "name": "wavewise",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "WaveWise Merchant in Codex and ChatGPT: read AI-visibility measurements, missions, evidence, confirmed brand facts and creator campaign plans. With your consent it can also record decisions, propose facts and corrections, start a re-measurement you have previewed, and draft creator sourcing briefs and plan changes.",
   "author": {
     "name": "WaveWise",
@@ -17,7 +17,6 @@
     "creators"
   ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "WaveWise",
     "shortDescription": "See how AI assistants present your products, and act on it",
